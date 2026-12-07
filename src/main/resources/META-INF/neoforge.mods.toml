@@ -25,7 +25,7 @@ authors="LimeGradient"
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''
-Example mod description.
+Steam & PSN like Achievement Sets for Minecraft
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
