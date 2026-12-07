@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "dev.limegradient.achievementsets.mixins",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "AdvancementsScreenMixin",
+    "ClientAdvancementsAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
